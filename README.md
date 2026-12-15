@@ -7,7 +7,7 @@ Do a join on that same data to see more results I could draw more conclusions fr
 I was curious to what the average price, discount, quantity and productid were as well and wanted to see if anything could be drawn from them. 
 I also wanted to see some information about the employees, mainly their age and their hire date to see how old the people working at Northwind were.
 
-All the explanations
+Query explanations
 
 Query 1 — SELECT statements
 query selects all orders that happened in 2017.
